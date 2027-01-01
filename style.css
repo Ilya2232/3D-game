@@ -1,0 +1,67 @@
+:root{--bg:#13392e;--mint:#cae5d6;--ink:#102821;--forest:#10392f;--accent:#ffbd39;--type:"Segoe UI Black",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:white;font:18px "Segoe UI",sans-serif}
+canvas{position:fixed;inset:0;z-index:-1}
+main{min-height:100dvh;padding:8vh 7vw;background:linear-gradient(90deg,#052820fa,#062920df 26%,transparent 68%);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+[hidden],footer{display:none}
+h1{font:1000 clamp(56px,7.8vw,144px)/1 var(--type);letter-spacing:-.015em;text-transform:uppercase;margin:0}
+p{margin:12px 0 5vh}
+h2{font-size:16px;color:var(--mint);margin:0 0 18px}
+#keys{display:grid;grid-template-columns:auto auto;gap:14px 32px;font-size:16px}
+kbd{display:inline-block;text-align:center;min-width:72px;padding:4px 6px;border:1px solid #ffffff75;border-radius:5px;font:600 14px "Segoe UI";margin-right:12px;background:#12362ee0}
+button{font:700 18px "Segoe UI";padding:16px 32px;border:0;border-radius:5px;color:var(--ink);background:var(--accent);cursor:pointer}
+button:hover{filter:brightness(1.12)}
+#start{margin-top:5vh}
+aside{position:fixed;bottom:5vh;left:5vw}
+#back{background:var(--forest);color:white;margin-right:10px}
+@media(max-width:800px){main{background:#09291fc9}#keys{gap:8px;font-size:14px}button{padding:12px}}
+@media(max-width:480px){#keys{grid-template-columns:auto}main{padding:24px}}
+@media(pointer:coarse) and (hover:none){main,aside{display:none}footer{display:grid;place-items:center;height:100dvh;text-align:center;padding:28px;font-size:24px}}
+
+h1,h2{text-wrap:balance}
+
+aside{inset:0;background:#07261dba;display:grid;place-content:center;gap:14px;text-align:center}
+aside h2{font-size:48px;color:white}
+#back{margin:0}
+output{position:fixed;bottom:12px;left:5%;background:var(--bg);padding:10px}
+@media(pointer:coarse) and (hover:none){aside{display:none}}
+#hud{position:fixed;inset:0;pointer-events:none}
+#reticle,#hint{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)}
+#reticle{width:4px;height:4px;color:white;background:currentColor;border-radius:50%;filter:drop-shadow(0 1px 2px black)}
+#reticle:before,#reticle:after{content:"";position:absolute;width:7px;height:2px;left:-11px;top:1px;background:currentColor;box-shadow:19px 0 currentColor}
+#reticle:after{transform-origin:13px 1px;transform:rotate(90deg)}
+#reticle.hit{color:var(--accent);transform:translate(-50%,-50%) rotate(45deg) scale(1.5)}
+#mag,#hint{background:#09241fec;padding:8px 16px;border-radius:5px;font-variant-numeric:tabular-nums}
+#mag{position:absolute;right:3vw;bottom:4vh;font-weight:600}
+#ammo{font-size:34px;color:var(--accent)}
+#hint{top:65%;white-space:nowrap}
+#hint:empty{display:none}
+main p{max-width:35ch}
+#damage{position:absolute;inset:0;box-shadow:inset 0 0 14vmin 4vmin #eb261bee;opacity:0}
+#life,#stats,#rest{position:absolute;background:#09241feb;border-radius:5px;font-weight:600;padding:8px 16px;font-variant-numeric:tabular-nums}
+#life{bottom:4vh;left:3vw}
+#hp{color:var(--mint);font-size:34px;margin-left:8px}
+#stats,#rest{left:50%;transform:translateX(-50%);white-space:nowrap;top:4vh}
+#stats b{color:var(--accent);margin:0 16px 0 4px}
+#stats b:last-child{margin-right:0}
+#rest{top:18vh}
+#rest:empty{display:none}
+#result{position:fixed;inset:0;background:#07261deb;display:grid;place-content:center;gap:12px;text-align:center}
+#result h2{font-size:clamp(32px,6vw,75px);color:white;margin:0}
+#result p{margin:0 0 14px;color:var(--mint)}
+#result div{display:flex;align-items:center;justify-content:space-between}
+#result strong{color:var(--accent);font-size:30px}
+#again{margin-top:18px}
+#result[hidden]{display:none}
+@media(max-width:510px){#stats,#life,#mag{font-size:14px;padding:6px}#hp,#ammo{font-size:24px}}
+@media(max-height:580px) and (min-width:360px){
+  main{padding:10px 4vw;font-size:14px}
+  main h1{font-size:clamp(30px,10vh,52px)}
+  main p{margin:4px 0 8px;max-width:100%}
+  main h2{font-size:14px;margin-bottom:6px}
+  #keys{grid-template-columns:auto auto;gap:5px 12px;font-size:13px}
+  kbd{min-width:56px;padding:2px 3px;font-size:12px;margin-right:5px}
+  #start{margin-top:10px;padding:8px 16px;font-size:16px}
+  #result{gap:5px}
+  #result p,#again{margin:0}
+}

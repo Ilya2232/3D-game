@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Джунгли — выбор меню</title>
+<meta name="description" content="Сравните пять вариантов игрового меню на живой арене.">
+<style>
+body{margin:0;background:#12362e;color:white;font:16px "Segoe UI";display:flex;flex-direction:column;height:100dvh}
+nav{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;padding:10px}
+a{color:inherit;padding:8px 12px;text-decoration:none;border-radius:5px}
+a.active,a:hover{background:#ffbd39;color:#12362e}
+iframe{border:none;width:100%;flex:1}
+</style>
+<nav><a class="active" href="./?v=1">1. Экспедиция</a><a href="./?v=2">2. Кино</a><a href="./?v=3">3. Терминал</a><a href="./?v=4">4. Аркада</a><a href="./?v=5">5. Атлас</a></nav>
+<iframe title="Игровое меню" name="game" src="./?v=1"></iframe>
+<script>
+for(const a of document.links){
+ a.target='game'
+ a.onclick=()=>{document.querySelector('.active').className='';a.className='active'}
+}
+</script></html>
+

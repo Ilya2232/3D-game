@@ -1,0 +1,44 @@
+{
+ "palettes": [],
+ "types": [],
+ "dealt": [
+  "pixelify",
+  "unbounded",
+  "sora"
+ ],
+ "layout": {
+  "gaming:nav": [
+   "nav-action-block"
+  ],
+  "gaming:footer": [
+   "footer-statement"
+  ],
+  "gaming:close": [
+   "close-word"
+  ],
+  "gaming:buttons": [
+   "bevel"
+  ],
+  "gaming:mark": [
+   "dots"
+  ],
+  "gaming:grounds": [
+   "islands"
+  ],
+  "gaming:density": [
+   "compact"
+  ],
+  "gaming:align": [
+   "left"
+  ],
+  "gaming:pictures": [
+   "soft"
+  ],
+  "gaming:showcase": [
+   "three-up"
+  ],
+  "gaming:form": [
+   "form-band"
+  ]
+ }
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Джунгли — оборона базы</title>
+<meta name="description" content="Обороняйте базу в джунглях от волн роботов и побейте свой рекорд.">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<body>
+<main>
+<h1>Джунгли</h1>
+<p>Отбивай волны роботов. Когда робот вспыхнет, прячься.</p>
+<h2>Управление</h2>
+<div id="keys"></div>
+<button id="start" disabled>Загрузка арены…</button>
+</main>
+<div id="hud" hidden>
+  <div id="damage"></div>
+  <div id="stats">Волна <b id="wave">1</b> Роботы <b id="remaining">3</b> Счёт <b id="score">0</b></div>
+  <div id="life">Здоровье <strong id="hp">100</strong></div>
+  <div id="rest"></div>
+  <div id="reticle"></div>
+  <div id="mag"><strong id="ammo">30</strong> / 30</div>
+  <div id="hint"></div>
+</div>
+<section id="result" hidden>
+  <h2>Игра окончена</h2>
+  <p>Волна <b id="lastWave"></b></p>
+  <div>Счёт <strong id="total"></strong></div>
+  <div>Рекорд <strong id="best"></strong></div>
+  <button id="again">Ещё раз</button>
+</section>
+<aside hidden><h2>Пауза</h2><button id="resume">Продолжить</button><button id="back">В меню</button></aside><output hidden></output>
+<footer>Для игры нужны компьютер, клавиатура и мышь.</footer>
+<script type="module" src="js/ui.js"></script>
+</body></html>
+
+
+
+
